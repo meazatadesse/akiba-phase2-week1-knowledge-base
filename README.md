@@ -18,6 +18,13 @@ The database contains five tables:
 | tags | Stores reusable document tags. |
 | document_tags | Connects documents with tags. |
 
+## Entity Relationship Diagram (ERD)
+
+The following diagram illustrates the database tables,
+their attributes, primary keys, foreign keys, and relationships.
+
+![Knowledge Base Database ERD](docs/knowledge_base_erd.png)
+
 ### Table Relationships
 
 - One user can create many documents.
